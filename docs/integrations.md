@@ -50,4 +50,3 @@ The stable OSM identifier seeds demonstrative telemetry; it does not come from s
 | Light and Dark themes | shared ThemeData and persisted theme mode |
 | README and 5–8 minute demo | root README.md and DEMO.md |
 
-Before submission, run the analyzer and tests, install the APK, and check email and Google auth, loading/error states, map/filter/detail/navigation, favorites, XP/redemption, reports, avatar isolation, theme and logout. The student has reported successful emulator checks; this document does not certify the final APK or the final test run. The original official assignment file was not independently available for this documentation revision; compare the checklist with the actual teacher brief.
